@@ -369,12 +369,15 @@
       { id: 'bpc', area: 'prev', label: 'Benefício assistencial (BPC/LOAS)' },
       { id: 'dem', area: 'trab', label: 'Fui dispensado(a) e tenho verbas a receber' },
       { id: 'tra', area: 'trab', label: 'Horas extras, falta de registro ou assédio no trabalho' },
+      { id: 'fam', area: 'civ', label: 'Divórcio, guarda, pensão alimentícia, inventário ou herança' },
+      { id: 'civ', area: 'civ', label: 'Contrato, imóvel, cobrança, indenização ou consumidor' },
       { id: 'out', area: 'out', label: 'Outra situação' }
     ],
     q2: {
       prev: ['Ainda não fiz nenhum pedido', 'Pedido em andamento no INSS', 'Pedido negado ou benefício cortado', 'Não sei ao certo'],
       trab: ['Ainda trabalho na empresa', 'Saí da empresa há menos de 2 anos', 'Saí da empresa há mais de 2 anos', 'Não sei ao certo'],
-      out: ['Envolve o INSS / previdência', 'Envolve trabalho / empresa', 'Não sei ao certo']
+      civ: ['Ainda não tomei nenhuma providência', 'Já houve conversa ou notificação com a outra parte', 'Já existe processo em andamento', 'Não sei ao certo'],
+      out: ['Envolve o INSS / previdência', 'Envolve trabalho / empresa', 'Envolve família, contrato ou imóvel', 'Não sei ao certo']
     },
     res: {
       apo: { tag: 'Previdenciário', title: 'Aposentadoria', text: 'Existem diferentes regras de aposentadoria e a mais adequada depende do seu histórico de contribuições, idade e tipo de atividade. O primeiro passo é conhecer o seu CNIS.', docs: ['CNIS (extrato no Meu INSS)', 'Carteira de trabalho e carnês', 'PPP, se houve atividade especial', 'RG, CPF e comprovante de residência'] },
@@ -384,6 +387,8 @@
       bpc: { tag: 'Previdenciário', title: 'BPC / LOAS', text: 'Benefício assistencial pago a pessoas idosas ou com deficiência em situação de baixa renda. Exige cadastro atualizado no CadÚnico e, em muitos casos, avaliação médica e social.', docs: ['Documentos de todos que moram na casa', 'Inscrição atualizada no CadÚnico', 'Comprovantes de renda da família', 'Laudos e exames (deficiência)'] },
       dem: { tag: 'Trabalhista', title: 'Dispensa e verbas rescisórias', text: 'Na saída da empresa, é possível conferir se saldo de salário, aviso prévio, férias, 13º e FGTS foram pagos corretamente, e o que fazer quando algo ficou de fora.', docs: ['Termo de rescisão (TRCT)', 'Carteira de trabalho e contrato', 'Holerites', 'Extrato do FGTS'] },
       tra: { tag: 'Trabalhista', title: 'Jornada, registro ou assédio no trabalho', text: 'Horas extras não pagas, trabalho sem carteira assinada ou situações de assédio exigem organizar provas e datas. Quanto antes você reunir o que tem, melhor a análise.', docs: ['Cartões de ponto ou registros de jornada', 'Prints, e-mails e mensagens', 'Holerites e comprovantes de pagamento', 'Nome de possíveis testemunhas'] },
+      fam: { tag: 'Civil · Família e sucessões', title: 'Família, herança e inventário', text: 'Divórcio, guarda, pensão alimentícia e inventário seguem caminhos diferentes conforme haja acordo, filhos menores ou bens a partilhar. Reunir os documentos e entender as opções é o primeiro passo.', docs: ['Certidões de casamento, nascimento ou óbito', 'Documentos pessoais de todos os envolvidos', 'Documentos dos bens (imóveis, veículos, contas)', 'Comprovantes de renda e despesas'] },
+      civ: { tag: 'Civil', title: 'Contratos, imóveis, indenizações e consumo', text: 'Em questões de contrato, imóvel, cobrança ou prejuízo, o que foi combinado e as provas guardadas fazem diferença. Vale reunir tudo antes de assinar, pagar ou tomar qualquer medida.', docs: ['Contrato, recibos e comprovantes de pagamento', 'Conversas, e-mails e notificações', 'Fotos, vídeos e outros registros do fato', 'Documentos do imóvel ou da compra, se houver'] },
       out: { tag: 'Orientação inicial', title: 'Vamos entender o seu caso', text: 'Conte o que está acontecendo, com suas palavras. Na conversa eu identifico a área envolvida e indico os melhores próximos passos.', docs: ['Documentos pessoais', 'Qualquer documento ligado ao caso', 'Um resumo com datas, se possível', 'Suas dúvidas principais'] }
     }
   };
@@ -435,6 +440,7 @@
       if (/mais de 2 anos/.test(q2)) return 'Atenção ao prazo: em regra, o direito de ação trabalhista prescreve em 2 anos após o fim do contrato. Vale conversar o quanto antes para avaliar o seu caso.';
       if (/menos de 2 anos/.test(q2)) return 'Existe um prazo de 2 anos após a saída da empresa para buscar direitos trabalhistas. Quanto antes você agir, melhor.';
       if (/negado|cortado/.test(q2)) return 'Guarde a carta de decisão do INSS: ela traz o motivo e os prazos para recorrer (em regra, 30 dias).';
+      if (/processo em andamento/.test(q2)) return 'Se há prazo correndo ou audiência marcada, avise já na primeira mensagem e leve o número do processo.';
       return '';
     };
     const result = () => {

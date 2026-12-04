@@ -5,14 +5,14 @@
  */
 window.SITE_CONFIG = {
   // WhatsApp com DDI + DDD + número, só dígitos. Ex.: "5551999998888"
-  whatsapp: "5500000000000",          // TODO: trocar pelo número real da Sheila
+  whatsapp: "5551993982630",          // (51) 99398-2630
 
   // Registro profissional exibido no rodapé e na seção "Sobre" (exigência da OAB)
   oab: "OAB/UF nº 00.000",            // TODO: trocar pelo número real
 
   // Identidade visual definitiva: "a" (Arco), "b" (Selo) ou "c" (Equilíbrio).
   // Quando preenchida, o site trava nessa identidade e esconde o seletor de marcas.
-  marca: "",
+  marca: "a",
 
   // Opcionais — deixe "" para ocultar
   instagram: "",                      // ex.: "https://instagram.com/usuario"

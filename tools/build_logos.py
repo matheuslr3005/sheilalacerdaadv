@@ -146,7 +146,7 @@ def lockup_a(P, A, BG):
     mark, _ = mark_a(P, A, BG)
     name_size, name_track = 30, 5.6
     name_d, name_w = SERIF.line("SHEILA LACERDA", name_size, 104, 44, name_track)
-    tag = "ADVOCACIA PREVIDENCIÁRIA E TRABALHISTA"
+    tag = "ADVOCACIA"
     tag_t = SANS.fit_tracking(tag, 8.4, name_w)
     tag_d, _ = SANS.line(tag, 8.4, 104, 71, tag_t)
     W = 104 + name_w + 2
@@ -184,7 +184,7 @@ def lockup_b(P, A, BG):
     sh_d, sh_w = SERIF.line("Sheila", 42, 108, 44, 0.4)
     la_d, la_w = SERIF_IT.line("Lacerda", 42, 108 + sh_w + 9, 44, 0.4)
     name_w = sh_w + 9 + la_w
-    tag = "DIREITO PREVIDENCIÁRIO E TRABALHISTA"
+    tag = "ADVOCACIA"
     tag_t = SANS.fit_tracking(tag, 8.4, name_w)
     tag_d, _ = SANS.line(tag, 8.4, 108, 70, tag_t)
     W = 108 + name_w + 2
@@ -212,7 +212,7 @@ def mark_c(P, A, BG):
 def lockup_c(P, A, BG):
     mark, _ = mark_c(P, A, BG)
     name_d, name_w = SANS_B.line("Sheila Lacerda", 33, 100, 44, -0.2)
-    tag = "ADVOCACIA PREVIDENCIÁRIA E TRABALHISTA"
+    tag = "ADVOCACIA"
     tag_t = SANS.fit_tracking(tag, 8.2, name_w)
     tag_d, _ = SANS.line(tag, 8.2, 100, 66, tag_t)
     W = 100 + name_w + 2
