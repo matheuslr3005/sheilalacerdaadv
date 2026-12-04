@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-brand="a">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Identidade visual — Sheila Lacerda Advocacia</title>
+<meta name="description" content="Três propostas de identidade visual para Sheila Lacerda Advocacia: logotipos, paletas, tipografia e aplicações.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E1B2F">
+<link rel="icon" type="image/svg+xml" href="assets/logos/logo-a-favicon.svg">
+<link rel="preload" href="assets/fonts/manrope-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className+=' js'</script>
+<style>
+  body{background:#0a0d14;color:#F6EFE0}
+  .id-top{position:sticky;top:0;z-index:50;background:rgba(10,13,20,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(246,239,224,.1)}
+  .id-top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+  .id-top a.back{font-size:.84rem;font-weight:700;letter-spacing:.04em;opacity:.85}
+  .id-top a.back:hover{opacity:1;color:#E7CF92}
+  .id-pick{display:flex;gap:.4rem}
+  .id-pick a{display:flex;align-items:center;gap:.55rem;padding:.35rem .9rem .35rem .4rem;border-radius:999px;border:1px solid rgba(246,239,224,.16);font-size:.8rem;font-weight:700;transition:background .3s,border-color .3s}
+  .id-pick a:hover{background:rgba(246,239,224,.08);border-color:rgba(246,239,224,.4)}
+  .id-pick .dot{width:26px;height:26px;border-radius:50%;display:flex;overflow:hidden;border:1px solid rgba(255,255,255,.35)}
+  .id-pick .dot i{flex:1}
+  .id-hero{padding:clamp(5rem,12vw,9rem) 0 clamp(3rem,6vw,5rem);text-align:center;position:relative;overflow:hidden;isolation:isolate}
+  .id-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(700px 400px at 20% 0%,rgba(200,162,74,.18),transparent 60%),radial-gradient(700px 400px at 80% 10%,rgba(74,20,35,.55),transparent 60%),radial-gradient(800px 500px at 50% 100%,rgba(16,58,52,.55),transparent 60%)}
+  .id-hero .eyebrow{color:#E7CF92;justify-content:center}
+  .id-hero h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(2.8rem,7vw,5.6rem);line-height:1;letter-spacing:-.012em;margin:1.4rem auto 1.4rem;max-width:16ch}
+  .id-hero h1 em{font-style:italic;color:#E7CF92}
+  .id-hero p{max-width:58ch;margin:0 auto;color:rgba(246,239,224,.72);font-size:1.12rem}
+  .id-hero .triple{display:flex;justify-content:center;gap:1.2rem;flex-wrap:wrap;margin-top:3rem}
+  .id-hero .triple a{width:min(100%,300px);padding:1.4rem;border-radius:22px;border:1px solid rgba(246,239,224,.14);background:rgba(246,239,224,.04);transition:transform .5s var(--ease),border-color .3s,background .3s;text-align:left}
+  .id-hero .triple a:hover{transform:translateY(-6px);border-color:rgba(246,239,224,.4);background:rgba(246,239,224,.08)}
+  .id-hero .triple .mk{height:92px;border-radius:14px;display:grid;place-items:center;margin-bottom:1rem;background:var(--bg)}
+  .id-hero .triple .mk svg{height:68px;width:auto}
+  .id-hero .triple b{display:block;font-size:1rem}.id-hero .triple small{opacity:.65;font-size:.82rem}
+
+  .optn{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg);color:var(--ink)}
+  .opt-head{display:grid;grid-template-columns:auto 1fr;gap:1.5rem 3rem;align-items:end;margin-bottom:3rem}
+  .opt-letter{font-family:var(--font-display);font-weight:var(--dw);font-size:clamp(6rem,14vw,11rem);line-height:.8;color:var(--accent);letter-spacing:var(--dt)}
+  .opt-head h2{font-size:calc(clamp(2.4rem,5vw,4rem) * var(--hs))}
+  .opt-head p{color:var(--muted);max-width:60ch;margin-top:.9rem}
+  .kw{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem}
+  .kw span{padding:.4rem .9rem;border-radius:999px;border:1px solid color-mix(in srgb,var(--primary) 25%,transparent);font-size:.78rem;font-weight:700;letter-spacing:.04em}
+  .stage{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+  .panel-l,.panel-d{border-radius:var(--radius);display:grid;place-items:center;padding:clamp(2rem,4vw,3.4rem);min-height:240px}
+  .panel-l{background:var(--card);border:1px solid color-mix(in srgb,var(--primary) 10%,transparent);--lg-p:var(--primary);--lg-bg:var(--bg)}
+  .panel-d{background:var(--primary);--lg-p:var(--bg);--lg-bg:var(--primary)}
+  .panel-l svg,.panel-d svg{width:min(100%,460px);height:auto}
+  .marks{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1.2rem}
+  .marks>div{border-radius:var(--radius);display:grid;place-items:center;padding:1.6rem;min-height:170px;position:relative}
+  .marks .m1{background:var(--card);border:1px solid color-mix(in srgb,var(--primary) 10%,transparent);--lg-p:var(--primary);--lg-bg:var(--bg)}
+  .marks .m2{background:var(--primary);--lg-p:var(--bg);--lg-bg:var(--primary)}
+  .marks .m3{background:var(--accent);--lg-p:var(--primary);--lg-bg:var(--accent)}
+  .marks .m4{background:var(--bg-2)}
+  .marks svg{height:110px;width:auto}
+  .marks img.fav{width:76px;height:76px;border-radius:18px;box-shadow:0 14px 30px -12px rgba(0,0,0,.4)}
+  .marks .m2 .cap{color:var(--bg)}
+  .marks .cap{position:absolute;left:.9rem;bottom:.7rem;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.6}
+  .sub{font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-ink);margin:3.4rem 0 1.2rem;display:flex;align-items:center;gap:.8rem}
+  .sub::after{content:"";height:1px;flex:1;background:color-mix(in srgb,var(--primary) 16%,transparent)}
+  .sw{display:grid;grid-template-columns:repeat(5,1fr);gap:.8rem}
+  .sw button{text-align:left;border-radius:18px;overflow:hidden;border:1px solid color-mix(in srgb,var(--primary) 12%,transparent);background:var(--card);transition:transform .4s var(--ease)}
+  .sw button:hover{transform:translateY(-4px)}
+  .sw i{display:block;height:92px}
+  .sw span{display:block;padding:.7rem .9rem .8rem;font-size:.78rem;line-height:1.35}
+  .sw b{display:block;font-size:.86rem}
+  .sw em{font-style:normal;opacity:.6;font-family:ui-monospace,monospace;font-size:.74rem}
+  .type{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+  .type>div{padding:2rem;border-radius:var(--radius);background:var(--card);border:1px solid color-mix(in srgb,var(--primary) 10%,transparent)}
+  .type small{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--accent-ink)}
+  .type .aa{font-family:var(--font-display);font-weight:var(--dw);font-size:5rem;line-height:1;margin:.6rem 0 .4rem;letter-spacing:var(--dt)}
+  .type .sample{font-family:var(--font-display);font-weight:var(--dw);font-size:calc(1.9rem * var(--hs) * 1.1);line-height:1.1;letter-spacing:var(--dt)}
+  .type .body{font-family:var(--font-body);font-size:1rem;color:var(--muted);margin-top:.8rem}
+  .apps{display:grid;grid-template-columns:1.2fr 1fr;gap:1.2rem;align-items:stretch}
+  .apps-l{display:grid;gap:1.2rem}
+  .scene{border-radius:var(--radius);background:var(--bg-2);padding:2rem;display:grid;place-items:center;position:relative;overflow:hidden}
+  .cards-row{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+  .bcard{aspect-ratio:1.75;width:100%;border-radius:12px;box-shadow:0 24px 40px -18px rgba(0,0,0,.45);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:1rem;position:relative;overflow:hidden}
+  .bcard.f{background:var(--primary);--lg-p:var(--bg);--lg-bg:var(--primary)}
+  .bcard.f>div{height:64%}
+  .bcard.f svg{height:100%;width:auto}
+  .bcard.b{background:var(--card);align-items:flex-start;text-align:left;padding:1.4rem 1.5rem;justify-content:space-between;--lg-p:var(--primary);--lg-bg:var(--bg)}
+  .bcard.b::after{content:"";position:absolute;right:0;top:0;bottom:0;width:7px;background:var(--accent)}
+  .bcard.b strong{font-family:var(--font-display);font-weight:var(--dw);font-size:calc(1.25rem * var(--hs) * 1.15);letter-spacing:var(--dt);line-height:1.1;display:block}
+  .bcard.b small{display:block;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);font-weight:700;margin-top:.3rem}
+  .bcard.b p{font-size:.62rem;line-height:1.55;color:var(--muted)}
+  .chat{width:min(100%,330px);border-radius:22px;background:#EDE7DC;padding:0;overflow:hidden;box-shadow:0 24px 40px -18px rgba(0,0,0,.4);font-family:var(--font-body)}
+  .chat header{display:flex;align-items:center;gap:.7rem;padding:.8rem 1rem;background:var(--primary);color:var(--bg)}
+  .chat header img{width:38px;height:38px;border-radius:50%;object-fit:cover;background:var(--bg)}
+  .chat header b{font-size:.86rem;display:block;line-height:1.2}.chat header small{font-size:.68rem;opacity:.7}
+  .chat .msgs{padding:1rem;display:grid;gap:.5rem;min-height:130px}
+  .chat .m{max-width:82%;padding:.55rem .8rem;border-radius:12px;font-size:.78rem;line-height:1.4;background:#fff;color:#1a1a1a}
+  .chat .m.me{justify-self:end;background:#D9F0C9}
+  .tabmock{width:min(100%,440px);border-radius:14px;background:#DFE1E5;padding:.7rem .7rem 0;box-shadow:0 24px 40px -18px rgba(0,0,0,.35)}
+  .tabmock .tb{display:flex;align-items:center;gap:.6rem;width:max-content;max-width:100%;padding:.55rem 1rem;border-radius:10px 10px 0 0;background:#fff;font-size:.74rem;color:#222;font-weight:500;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  .tabmock .tb img{width:16px;height:16px;border-radius:4px;flex:none}
+  .tabmock .url{background:#fff;padding:.55rem 1rem;font-size:.74rem;color:#555;display:flex;align-items:center;gap:.6rem}
+  .tabmock .url span{flex:1;padding:.35rem .9rem;border-radius:999px;background:#F1F3F4}
+  .tabmock .page{height:70px;background:var(--primary);margin:0 -.7rem;border-radius:0 0 14px 14px;display:flex;align-items:center;padding:0 1.2rem;--lg-p:var(--bg);--lg-bg:var(--primary)}
+  .tabmock .page svg{height:36px;width:auto}
+  .avatars{display:flex;gap:1.4rem;align-items:center;justify-content:center;flex-wrap:wrap}
+  .avatars figure{margin:0;text-align:center;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+  .avatars figcaption{opacity:.7}
+  .avatars img{width:104px;height:104px;border-radius:50%;margin:0 auto .5rem;box-shadow:0 18px 32px -14px rgba(0,0,0,.45);background:var(--primary)}
+  .avatars img.sq{border-radius:24px;width:92px;height:92px}
+  .cta-row{display:flex;gap:1rem;flex-wrap:wrap;margin-top:3rem;align-items:center}
+  .dl{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.4rem}
+  .dl a{font-size:.78rem;font-weight:700;padding:.5rem .9rem;border-radius:999px;border:1px solid color-mix(in srgb,var(--primary) 25%,transparent)}
+  .dl a:hover{background:var(--primary);color:var(--bg)}
+  .toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,30px);opacity:0;background:#F6EFE0;color:#0E1B2F;padding:.7rem 1.2rem;border-radius:999px;font-weight:700;font-size:.85rem;z-index:300;transition:all .4s var(--ease);pointer-events:none}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .id-foot{padding:5rem 0;text-align:center}
+  .id-foot h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.05}
+  .id-foot h2 em{font-style:italic;color:#E7CF92}
+  .id-foot p{color:rgba(246,239,224,.7);max-width:52ch;margin:1.2rem auto 2rem}
+  .id-foot .row{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+  @media (max-width:900px){
+    .stage,.type,.apps,.cards-row{grid-template-columns:1fr}
+    .marks{grid-template-columns:1fr 1fr}
+    .sw{grid-template-columns:repeat(2,1fr)}
+    .opt-head{grid-template-columns:1fr}
+    .opt-letter{font-size:6rem}
+    .id-pick a span{display:none}.id-pick a{padding:.35rem}
+  }
+</style>
+</head>
+<body>
+
+<div class="id-top">
+  <div class="wrap">
+    <a class="back" href="index.html">← Voltar ao site</a>
+    <nav class="id-pick" aria-label="Ir para a opção">
+      <a href="#opcao-a"><span class="dot" data-brand="a"><i style="background:#0E1B2F"></i><i style="background:#C8A24A"></i></span><span>A · Arco</span></a>
+      <a href="#opcao-b"><span class="dot" data-brand="b"><i style="background:#4A1423"></i><i style="background:#D2A98B"></i></span><span>B · Selo</span></a>
+      <a href="#opcao-c"><span class="dot" data-brand="c"><i style="background:#103A34"></i><i style="background:#B8975A"></i></span><span>C · Equilíbrio</span></a>
+    </nav>
+  </div>
+</div>
+
+<header class="id-hero">
+  <div class="wrap">
+    <p class="eyebrow">Identidade visual · Proposta</p>
+    <h1>Três caminhos para a marca da <em>Sheila</em>.</h1>
+    <p>Cada proposta traz logotipo, paleta, tipografia e aplicações. Todas elas já estão aplicadas no site: é só escolher a que mais combina com você e ver a página inteira se transformar.</p>
+    <div class="triple">
+      <a href="#opcao-a" data-brand="a"><div class="mk" data-logo="mark"></div><b>A · Arco</b><small>Clássico, autoridade e sofisticação</small></a>
+      <a href="#opcao-b" data-brand="b"><div class="mk" data-logo="mark"></div><b>B · Selo</b><small>Tradição, confiança e acolhimento</small></a>
+      <a href="#opcao-c" data-brand="c"><div class="mk" data-logo="mark"></div><b>C · Equilíbrio</b><small>Moderno, direto e digital</small></a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ OPÇÃO A ============ -->
+<section class="optn" id="opcao-a" data-brand="a">
+  <div class="wrap">
+    <div class="opt-head reveal">
+      <div class="opt-letter" aria-hidden="true">A</div>
+      <div>
+        <h2>Arco</h2>
+        <p>O arco é abrigo, entrada e proteção: a ideia de amparo que o Direito Previdenciário e o Trabalhista oferecem a quem precisa. O monograma <b>SL</b> assina a marca com a elegância de uma serifa clássica. Dourado sobre azul-noite transmite autoridade, tradição e sofisticação.</p>
+        <div class="kw"><span>Clássico</span><span>Autoridade</span><span>Sofisticação</span></div>
+      </div>
+    </div>
+
+    <div class="stage reveal"><div class="panel-l"><div data-logo="lockup"></div></div><div class="panel-d"><div data-logo="lockup"></div></div></div>
+    <div class="marks reveal">
+      <div class="m1"><div data-logo="mark"></div><span class="cap">Símbolo</span></div>
+      <div class="m2"><div data-logo="mark"></div><span class="cap">Fundo escuro</span></div>
+      <div class="m3"><div data-logo="mark"></div><span class="cap">Sobre dourado</span></div>
+      <div class="m4"><img class="fav" src="assets/logos/logo-a-favicon.svg" alt="Ícone do site, opção A"><span class="cap">Ícone / favicon</span></div>
+    </div>
+
+    <h3 class="sub">Paleta</h3>
+    <div class="sw">
+      <button data-hex="#0E1B2F"><i style="background:#0E1B2F"></i><span><b>Azul-noite</b><em>#0E1B2F</em></span></button>
+      <button data-hex="#16294A"><i style="background:#16294A"></i><span><b>Azul-aço</b><em>#16294A</em></span></button>
+      <button data-hex="#C8A24A"><i style="background:#C8A24A"></i><span><b>Dourado</b><em>#C8A24A</em></span></button>
+      <button data-hex="#F6EFE0"><i style="background:#F6EFE0"></i><span><b>Marfim</b><em>#F6EFE0</em></span></button>
+      <button data-hex="#0B1424"><i style="background:#0B1424"></i><span><b>Tinta</b><em>#0B1424</em></span></button>
+    </div>
+
+    <h3 class="sub">Tipografia</h3>
+    <div class="type">
+      <div><small>Títulos · Cormorant Garamond</small><div class="aa">Aa</div><div class="sample">Encontrar o <em class="it">melhor caminho</em>.</div></div>
+      <div><small>Textos · Manrope</small><div class="aa" style="font-family:var(--font-body);font-weight:600;letter-spacing:-.04em">Aa</div><div class="body">Aposentadoria, benefícios do INSS, demissão e verbas trabalhistas: explico cada passo em linguagem clara e acompanho o seu caso de perto.</div></div>
+    </div>
+
+    <h3 class="sub">Aplicações</h3>
+    <div class="apps">
+      <div class="apps-l">
+        <div class="scene"><div class="cards-row" style="width:100%">
+          <div class="bcard f"><div data-logo="mark"></div></div>
+          <div class="bcard b"><div><strong>Sheila Lacerda</strong><small>Advogada · Previdenciário e Trabalhista</small></div><p><span data-oab>OAB/UF nº 00.000</span><br>(00) 00000-0000<br>contato@seudominio.com.br</p></div>
+        </div></div>
+        <div class="scene"><div class="tabmock"><div class="tb"><img src="assets/logos/logo-a-favicon.svg" alt="">Sheila Lacerda | Advogada Previdenciária e Trabalhista</div><div class="url"><span>seudominio.com.br</span></div><div class="page"><div data-logo="compact"></div></div></div></div>
+      </div>
+      <div class="apps-l">
+        <div class="scene"><div class="chat"><header><img src="assets/logos/logo-a-favicon.svg" alt=""><div><b>Sheila Lacerda · Advocacia</b><small>conta comercial</small></div></header><div class="msgs"><div class="m">Olá! Como posso ajudar você hoje?</div><div class="m me">Quero saber sobre minha aposentadoria</div></div></div></div>
+        <div class="scene"><div class="avatars"><figure><img src="assets/logos/logo-a-favicon.svg" alt=""><figcaption>WhatsApp</figcaption></figure><figure><img src="assets/logos/logo-a-favicon.svg" alt=""><figcaption>Instagram</figcaption></figure></div></div>
+      </div>
+    </div>
+
+    <div class="dl" aria-label="Arquivos da opção A">
+      <a href="assets/logos/logo-a-horizontal.svg" download>Logotipo (SVG)</a><a href="assets/logos/logo-a-horizontal-reverse.svg" download>Logotipo fundo escuro (SVG)</a><a href="assets/logos/logo-a-mark.svg" download>Símbolo (SVG)</a><a href="assets/logos/logo-a-favicon.svg" download>Ícone (SVG)</a>
+    </div>
+    <div class="cta-row"><a class="btn btn-dark" href="index.html?marca=a" data-pick="a">Ver o site com a opção A <svg class="i"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<!-- ============ OPÇÃO B ============ -->
+<section class="optn" id="opcao-b" data-brand="b">
+  <div class="wrap">
+    <div class="opt-head reveal">
+      <div class="opt-letter" aria-hidden="true">B</div>
+      <div>
+        <h2>Selo</h2>
+        <p>Inspirado nos selos e brasões da tradição jurídica: a balança no centro e o nome em anel. Bordô e champanhe trazem calor, seriedade e um ar de escritório boutique. Transmite confiança, solidez e acolhimento.</p>
+        <div class="kw"><span>Tradição</span><span>Confiança</span><span>Acolhimento</span></div>
+      </div>
+    </div>
+
+    <div class="stage reveal"><div class="panel-l"><div data-logo="lockup"></div></div><div class="panel-d"><div data-logo="lockup"></div></div></div>
+    <div class="marks reveal">
+      <div class="m1"><div data-logo="mark"></div><span class="cap">Símbolo</span></div>
+      <div class="m2"><div data-logo="mark"></div><span class="cap">Fundo escuro</span></div>
+      <div class="m3"><div data-logo="mark"></div><span class="cap">Sobre champanhe</span></div>
+      <div class="m4"><img class="fav" src="assets/logos/logo-b-favicon.svg" alt="Ícone do site, opção B"><span class="cap">Ícone / favicon</span></div>
+    </div>
+
+    <h3 class="sub">Paleta</h3>
+    <div class="sw">
+      <button data-hex="#4A1423"><i style="background:#4A1423"></i><span><b>Bordô</b><em>#4A1423</em></span></button>
+      <button data-hex="#6A1F35"><i style="background:#6A1F35"></i><span><b>Vinho</b><em>#6A1F35</em></span></button>
+      <button data-hex="#D2A98B"><i style="background:#D2A98B"></i><span><b>Champanhe</b><em>#D2A98B</em></span></button>
+      <button data-hex="#F7EFE9"><i style="background:#F7EFE9"></i><span><b>Marfim rosado</b><em>#F7EFE9</em></span></button>
+      <button data-hex="#2A0D15"><i style="background:#2A0D15"></i><span><b>Tinta</b><em>#2A0D15</em></span></button>
+    </div>
+
+    <h3 class="sub">Tipografia</h3>
+    <div class="type">
+      <div><small>Títulos · Cormorant Garamond</small><div class="aa">Aa</div><div class="sample">Encontrar o <em class="it">melhor caminho</em>.</div></div>
+      <div><small>Textos · Manrope</small><div class="aa" style="font-family:var(--font-body);font-weight:600;letter-spacing:-.04em">Aa</div><div class="body">Aposentadoria, benefícios do INSS, demissão e verbas trabalhistas: explico cada passo em linguagem clara e acompanho o seu caso de perto.</div></div>
+    </div>
+
+    <h3 class="sub">Aplicações</h3>
+    <div class="apps">
+      <div class="apps-l">
+        <div class="scene"><div class="cards-row" style="width:100%">
+          <div class="bcard f"><div data-logo="mark"></div></div>
+          <div class="bcard b"><div><strong>Sheila Lacerda</strong><small>Advogada · Previdenciário e Trabalhista</small></div><p><span data-oab>OAB/UF nº 00.000</span><br>(00) 00000-0000<br>contato@seudominio.com.br</p></div>
+        </div></div>
+        <div class="scene"><div class="tabmock"><div class="tb"><img src="assets/logos/logo-b-favicon.svg" alt="">Sheila Lacerda | Advogada Previdenciária e Trabalhista</div><div class="url"><span>seudominio.com.br</span></div><div class="page"><div data-logo="compact"></div></div></div></div>
+      </div>
+      <div class="apps-l">
+        <div class="scene"><div class="chat"><header><img src="assets/logos/logo-b-favicon.svg" alt=""><div><b>Sheila Lacerda · Advocacia</b><small>conta comercial</small></div></header><div class="msgs"><div class="m">Olá! Como posso ajudar você hoje?</div><div class="m me">Quero saber sobre minha aposentadoria</div></div></div></div>
+        <div class="scene"><div class="avatars"><figure><img src="assets/logos/logo-b-favicon.svg" alt=""><figcaption>WhatsApp</figcaption></figure><figure><img src="assets/logos/logo-b-favicon.svg" alt=""><figcaption>Instagram</figcaption></figure></div></div>
+      </div>
+    </div>
+
+    <div class="dl" aria-label="Arquivos da opção B">
+      <a href="assets/logos/logo-b-horizontal.svg" download>Logotipo (SVG)</a><a href="assets/logos/logo-b-horizontal-reverse.svg" download>Logotipo fundo escuro (SVG)</a><a href="assets/logos/logo-b-mark.svg" download>Símbolo (SVG)</a><a href="assets/logos/logo-b-favicon.svg" download>Ícone (SVG)</a>
+    </div>
+    <div class="cta-row"><a class="btn btn-dark" href="index.html?marca=b" data-pick="b">Ver o site com a opção B <svg class="i"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<!-- ============ OPÇÃO C ============ -->
+<section class="optn" id="opcao-c" data-brand="c">
+  <div class="wrap">
+    <div class="opt-head reveal">
+      <div class="opt-letter" aria-hidden="true">C</div>
+      <div>
+        <h2>Equilíbrio</h2>
+        <p>Um <b>S</b> geométrico em duas cores, formado por dois arcos que se encaixam em equilíbrio: a ideia de balança sem o clichê. Esmeralda e latão com tipografia sem serifa: moderno, direto e perfeito para o digital (ícone de app, avatar de WhatsApp e Instagram).</p>
+        <div class="kw"><span>Moderno</span><span>Direto</span><span>Digital</span></div>
+      </div>
+    </div>
+
+    <div class="stage reveal"><div class="panel-l"><div data-logo="lockup"></div></div><div class="panel-d"><div data-logo="lockup"></div></div></div>
+    <div class="marks reveal">
+      <div class="m1"><div data-logo="mark"></div><span class="cap">Símbolo</span></div>
+      <div class="m2"><div data-logo="mark"></div><span class="cap">Fundo escuro</span></div>
+      <div class="m3"><div data-logo="mark"></div><span class="cap">Sobre latão</span></div>
+      <div class="m4"><img class="fav" src="assets/logos/logo-c-favicon.svg" alt="Ícone do site, opção C"><span class="cap">Ícone / favicon</span></div>
+    </div>
+
+    <h3 class="sub">Paleta</h3>
+    <div class="sw">
+      <button data-hex="#103A34"><i style="background:#103A34"></i><span><b>Esmeralda</b><em>#103A34</em></span></button>
+      <button data-hex="#1A524A"><i style="background:#1A524A"></i><span><b>Floresta</b><em>#1A524A</em></span></button>
+      <button data-hex="#B8975A"><i style="background:#B8975A"></i><span><b>Latão</b><em>#B8975A</em></span></button>
+      <button data-hex="#F2EEE4"><i style="background:#F2EEE4"></i><span><b>Areia</b><em>#F2EEE4</em></span></button>
+      <button data-hex="#0C211E"><i style="background:#0C211E"></i><span><b>Tinta</b><em>#0C211E</em></span></button>
+    </div>
+
+    <h3 class="sub">Tipografia</h3>
+    <div class="type">
+      <div><small>Títulos e textos · Manrope</small><div class="aa">Aa</div><div class="sample">Encontrar o <em class="it">melhor caminho</em>.</div></div>
+      <div><small>Textos · Manrope</small><div class="aa" style="font-family:var(--font-body);font-weight:500;letter-spacing:-.04em">Aa</div><div class="body">Aposentadoria, benefícios do INSS, demissão e verbas trabalhistas: explico cada passo em linguagem clara e acompanho o seu caso de perto.</div></div>
+    </div>
+
+    <h3 class="sub">Aplicações</h3>
+    <div class="apps">
+      <div class="apps-l">
+        <div class="scene"><div class="cards-row" style="width:100%">
+          <div class="bcard f"><div data-logo="mark"></div></div>
+          <div class="bcard b"><div><strong>Sheila Lacerda</strong><small>Advogada · Previdenciário e Trabalhista</small></div><p><span data-oab>OAB/UF nº 00.000</span><br>(00) 00000-0000<br>contato@seudominio.com.br</p></div>
+        </div></div>
+        <div class="scene"><div class="tabmock"><div class="tb"><img src="assets/logos/logo-c-favicon.svg" alt="">Sheila Lacerda | Advogada Previdenciária e Trabalhista</div><div class="url"><span>seudominio.com.br</span></div><div class="page"><div data-logo="compact"></div></div></div></div>
+      </div>
+      <div class="apps-l">
+        <div class="scene"><div class="chat"><header><img src="assets/logos/logo-c-favicon.svg" alt=""><div><b>Sheila Lacerda · Advocacia</b><small>conta comercial</small></div></header><div class="msgs"><div class="m">Olá! Como posso ajudar você hoje?</div><div class="m me">Quero saber sobre minha aposentadoria</div></div></div></div>
+        <div class="scene"><div class="avatars"><figure><img src="assets/logos/logo-c-favicon.svg" alt=""><figcaption>WhatsApp</figcaption></figure><figure><img class="sq" src="assets/logos/logo-c-favicon.svg" alt=""><figcaption>Instagram</figcaption></figure></div></div>
+      </div>
+    </div>
+
+    <div class="dl" aria-label="Arquivos da opção C">
+      <a href="assets/logos/logo-c-horizontal.svg" download>Logotipo (SVG)</a><a href="assets/logos/logo-c-horizontal-reverse.svg" download>Logotipo fundo escuro (SVG)</a><a href="assets/logos/logo-c-mark.svg" download>Símbolo (SVG)</a><a href="assets/logos/logo-c-favicon.svg" download>Ícone (SVG)</a>
+    </div>
+    <div class="cta-row"><a class="btn btn-dark" href="index.html?marca=c" data-pick="c">Ver o site com a opção C <svg class="i"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<section class="id-foot">
+  <div class="wrap">
+    <h2>Qual delas tem a <em>sua cara</em>?</h2>
+    <p>Escolha uma letra e a gente finaliza o site com ela: arquivos dos logotipos, favicon, cores e tipografia já ficam prontos para uso em cartão, Instagram e WhatsApp.</p>
+    <div class="row">
+      <a class="btn btn-primary" href="index.html?marca=a" style="background:#C8A24A;color:#0E1B2F">Ver com A · Arco</a>
+      <a class="btn btn-primary" href="index.html?marca=b" style="background:#D2A98B;color:#4A1423">Ver com B · Selo</a>
+      <a class="btn btn-primary" href="index.html?marca=c" style="background:#B8975A;color:#103A34">Ver com C · Equilíbrio</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol></defs></svg>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/logos.js"></script>
+<script>
+(function(){
+  var L = window.SL_LOGOS || {};
+  // cada logo usa a identidade do bloco [data-brand] mais próximo
+  document.querySelectorAll('[data-logo]').forEach(function(el){
+    var holder = el.closest('[data-brand]'); var b = holder ? holder.dataset.brand : 'a';
+    if (L[b] && L[b][el.dataset.logo]) el.innerHTML = L[b][el.dataset.logo];
+  });
+  document.querySelectorAll('[data-oab]').forEach(function(e){ e.textContent = (window.SITE_CONFIG||{}).oab || 'OAB/UF nº 00.000'; });
+  // escolher uma opção grava a preferência
+  document.querySelectorAll('[data-pick]').forEach(function(a){
+    a.addEventListener('click', function(){ try{ localStorage.setItem('sl-brand', a.dataset.pick) }catch(e){} });
+  });
+  // copiar hex
+  var toast = document.querySelector('.toast'), t;
+  document.querySelectorAll('.sw button').forEach(function(b){
+    b.addEventListener('click', function(){
+      var hex = b.dataset.hex;
+      (navigator.clipboard ? navigator.clipboard.writeText(hex) : Promise.reject()).catch(function(){}).then(function(){
+        toast.textContent = 'Cor ' + hex + ' copiada'; toast.classList.add('show'); clearTimeout(t); t = setTimeout(function(){ toast.classList.remove('show') }, 1600);
+      });
+    });
+  });
+  // reveal
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target) } }) }, {threshold:.1});
+    els.forEach(function(e){ io.observe(e) });
+  } else els.forEach(function(e){ e.classList.add('in') });
+})();
+</script>
+</body>
+</html>

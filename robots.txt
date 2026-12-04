@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /identidade.html
+# Quando o domínio estiver definido, acrescente:
+# Sitemap: https://SEU-DOMINIO/sitemap.xml
