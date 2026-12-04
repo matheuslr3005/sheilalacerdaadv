@@ -93,7 +93,7 @@
 
 <!-- ================= HERO ================= -->
 <section class="hero" id="inicio">
-  <div class="hero-bg" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span></div>
+  <div class="hero-bg" aria-hidden="true"><span class="grid"></span><span class="orb o1"></span><span class="orb o2"></span></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow fade-up" style="--d:0">Direito Previdenciário &amp; do Trabalho</p>
@@ -119,17 +119,22 @@
       </ul>
     </div>
 
-    <div class="portrait fade-up" style="--d:2">
-      <span class="ring"></span><span class="ring r2"></span><span class="ring r3"></span>
-      <svg class="spin" viewBox="0 0 200 200" aria-hidden="true">
-        <defs><path id="ringpath" d="M100,100 m-90,0 a90,90 0 1,1 180,0 a90,90 0 1,1 -180,0"/></defs>
-        <text><textPath href="#ringpath" textLength="560" lengthAdjust="spacing">DIREITO PREVIDENCIÁRIO ◆ DIREITO DO TRABALHO ◆ ADVOCACIA ◆</textPath></text>
+    <div class="route fade-up" style="--d:2" role="group" aria-label="Um caminho com quatro paradas: aposentadoria, benefício negado, verbas rescisórias e o seu melhor caminho">
+      <svg class="route-svg" viewBox="0 0 520 600" aria-hidden="true" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="0" y1="600" x2="0" y2="0">
+            <stop offset="0" style="stop-color:var(--accent);stop-opacity:.55"/><stop offset="1" style="stop-color:var(--accent-soft)"/>
+          </linearGradient>
+        </defs>
+        <path id="route-base" class="route-base" d="M70 580C70 480 250 520 270 420C290 320 90 340 130 230C170 120 400 160 430 40"/>
+        <path id="route-trail" class="route-trail" d="M70 580C70 480 250 520 270 420C290 320 90 340 130 230C170 120 400 160 430 40"/>
       </svg>
-      <div class="photo"><img src="assets/img/sheila.jpg" width="564" height="564" alt="Retrato de Sheila Lacerda, advogada"></div>
-      <span class="chip c1"><span class="fl"><i></i>Aposentadoria</span></span>
-      <span class="chip c2"><span class="fl"><i></i>BPC / LOAS</span></span>
-      <span class="chip c3"><span class="fl"><i></i>Verbas rescisórias</span></span>
-      <span class="chip c4"><span class="fl"><i></i>Pensão por morte</span></span>
+      <span class="route-start" aria-hidden="true"><i></i>Você está aqui</span>
+      <a class="stop" href="#triagem" data-t=".18"><span class="dot"></span><span class="tag"><b>Aposentadoria</b><small>Qual regra vale para você</small></span></a>
+      <a class="stop" href="#triagem" data-t=".43"><span class="dot"></span><span class="tag"><b>Benefício negado</b><small>Motivo, prazos e recursos</small></span></a>
+      <a class="stop" href="#triagem" data-t=".68"><span class="dot"></span><span class="tag"><b>Verbas rescisórias</b><small>O que foi pago e o que falta</small></span></a>
+      <a class="stop goal" href="#triagem" data-t=".985"><span class="dot"></span><span class="tag"><b>Seu melhor caminho</b><small>Estratégia clara para o caso</small></span></a>
+      <span class="runner" aria-hidden="true"></span>
     </div>
   </div>
 </section>
@@ -350,10 +355,11 @@
 <!-- ================= SOBRE ================= -->
 <section class="section about" id="sobre">
   <div class="wrap about-grid">
-    <div class="about-photo reveal">
-      <span class="frame2" aria-hidden="true"></span><span class="frame" aria-hidden="true"></span>
-      <div class="pic"><img src="assets/img/sheila.jpg" width="564" height="564" loading="lazy" alt="Sheila Lacerda, advogada previdenciária e trabalhista"></div>
-      <div class="about-badge"><b>Sheila Lacerda</b>Advogada · <span data-oab></span></div>
+    <div class="about-art reveal">
+      <div class="arch">
+        <div class="mk" data-logo="mark"></div>
+        <div class="sig"><b>Sheila Lacerda</b><span>Advogada · <span data-oab></span></span><em>Previdenciário · Trabalhista</em></div>
+      </div>
     </div>
     <div class="reveal" style="--d:2">
       <p class="eyebrow">Sobre</p>

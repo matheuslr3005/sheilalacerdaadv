@@ -226,20 +226,64 @@
     });
   };
 
-  const heroParallax = () => {
+  /* ---------- hero: "O Caminho" (rota com paradas) ---------- */
+  const heroRoute = () => {
     const hero = $('.hero');
-    const portrait = $('.portrait');
-    if (!hero || !finePointer || reduce) return;
+    const box = $('.route');
+    if (!hero || !box) return;
+    const base = $('#route-base', box), trail = $('#route-trail', box), runner = $('.runner', box);
+    const W = 520, H = 600, L = base.getTotalLength();
+    const stops = $$('.stop', box);
+    const at = (t) => base.getPointAtLength(L * t);
+    const place = (el, pt) => { el.style.left = (pt.x / W * 100) + '%'; el.style.top = (pt.y / H * 100) + '%'; };
+    stops.forEach((s) => {
+      const pt = at(+s.dataset.t);
+      place(s, pt);
+      s.classList.add(pt.x < W * 0.5 ? 'r' : 'l');
+    });
+    trail.style.strokeDasharray = L;
+    const draw = (p) => {
+      trail.style.strokeDashoffset = L * (1 - p);
+      place(runner, at(p));
+      let near = null, best = 1;
+      stops.forEach((s) => {
+        const d = Math.abs(+s.dataset.t - p);
+        s.classList.toggle('passed', +s.dataset.t <= p + 0.005);
+        if (d < best) { best = d; near = s; }
+      });
+      stops.forEach((s) => s.classList.toggle('active', s === near && best < 0.1));
+    };
+    if (reduce) { draw(1); return; }
+
+    // glow que segue o mouse
     hero.addEventListener('pointermove', (e) => {
       const r = hero.getBoundingClientRect();
-      const nx = (e.clientX - r.left) / r.width, ny = (e.clientY - r.top) / r.height;
-      hero.style.setProperty('--mx', (nx * 100).toFixed(1) + '%');
-      hero.style.setProperty('--my', (ny * 100).toFixed(1) + '%');
-      if (portrait) {
-        portrait.style.setProperty('--px', ((nx - 0.5) * 28).toFixed(1));
-        portrait.style.setProperty('--py', ((ny - 0.5) * 28).toFixed(1));
-      }
+      hero.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100).toFixed(1) + '%');
+      hero.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100).toFixed(1) + '%');
     });
+
+    let p = 0, target = 0, manual = false, timer = 0;
+    const setFromPointer = (clientY) => {
+      const r = box.getBoundingClientRect();
+      target = clamp(1.08 - (clientY - r.top) / r.height * 1.16);
+      manual = true;
+      clearTimeout(timer);
+      timer = setTimeout(() => { manual = false; }, 2600);
+    };
+    hero.addEventListener('pointermove', (e) => setFromPointer(e.clientY));
+    box.addEventListener('pointerdown', (e) => setFromPointer(e.clientY));
+    stops.forEach((s) => {
+      s.addEventListener('pointerenter', () => { target = +s.dataset.t; manual = true; clearTimeout(timer); timer = setTimeout(() => { manual = false; }, 2600); });
+      s.addEventListener('focus', () => { target = +s.dataset.t; manual = true; });
+    });
+    const t0 = performance.now();
+    const tick = (now) => {
+      if (!manual) target = (Math.sin((now - t0) / 2600 - 1.2) + 1) / 2 * 0.97 + 0.03;
+      p += (target - p) * 0.07;
+      draw(p);
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
   };
 
   /* ---------- tabs das áreas ---------- */
@@ -471,7 +515,7 @@
     cursor();
     magnetic();
     tilt();
-    heroParallax();
+    heroRoute();
     timelineEl = $('.steps');
     addEventListener('scroll', onScroll, { passive: true });
     addEventListener('resize', onScroll);
