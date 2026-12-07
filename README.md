@@ -24,7 +24,7 @@ Para ver o site com cada identidade: `index.html?marca=a`, `?marca=b` ou `?marca
 ## O que preencher antes de publicar — `assets/js/config.js`
 
 - `whatsapp` — já preenchido: (51) 99398-2630.
-- `oab` — registro profissional (exigência da OAB): hoje "OAB nº 118.084"; falta incluir a UF (ex.: "OAB/RS nº 118.084").
+- `oab` — registro profissional (exigência da OAB): "OAB/RS nº 118.084".
 - `marca` — travada na identidade A (Arco); o seletor de identidades fica oculto. `"b"`/`"c"` ainda funcionam; `""` reabre o seletor.
 - `instagram`, `email`, `cidade` — opcionais; só aparecem se preenchidos.
 
