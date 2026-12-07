@@ -8,7 +8,7 @@ window.SITE_CONFIG = {
   whatsapp: "5551993982630",          // (51) 99398-2630
 
   // Registro profissional exibido no rodapé e na seção "Sobre" (exigência da OAB)
-  oab: "OAB/UF nº 00.000",            // TODO: trocar pelo número real
+  oab: "OAB nº 118.084",               // TODO: confirmar a UF e escrever "OAB/UF nº 118.084"
 
   // Identidade visual definitiva: "a" (Arco), "b" (Selo) ou "c" (Equilíbrio).
   // Quando preenchida, o site trava nessa identidade e esconde o seletor de marcas.
